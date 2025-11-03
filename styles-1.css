@@ -6,20 +6,53 @@ body {
 .number {
   background-color: lightblue;
   text-align: center;
-  border-radius: 10px;
+  padding: 6px;
+  border-radius: 8px;
+  border: black 1px solid;
   font-weight: bold;
+  display: grid;
 }
 
 .letter {
   background-color: white;
   text-align: center;
-  border-radius: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: black 1px dotted;
   font-weight: bold;
 }
 
 .story {
   background-color: pink;
   text-align: center;
+  padding: 10px;
   border-radius: 10px;
   font-weight: bold;
+}
+
+.container1 {
+  display: grid;
+  margin: 10px;
+  margin-top: 20px;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 40px 40px 40px 40px 40px 40px 60px 60px;
+  grid-gap: 4px;
+}
+
+.container2 {
+  display: grid;
+  margin: 10px;
+  margin-top: 30px;
+  grid-template-columns: 50px 50px 50px 50px 50px;
+  grid-template-rows: 30px 60px 70px 60px 30px 60px;
+  grid-gap: 10px;
+}
+
+.container3 {
+  display: grid;
+  margin: 10px;
+  margin-top: 30px;
+  grid-template-columns: 120px 140px 320px 140px 80px;
+  grid-template-rows: 40px 40px 40px 40px 40px 40px;
+  grid-gap: 4px;
 }
